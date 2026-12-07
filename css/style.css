@@ -1,6 +1,18 @@
 :root{
   --dark: #172033;
+  --white: #ffffff;
+  --primary: #4f6df5;
+  --primary-hover: #6882f5;
+  --primary-active: #2d44b6;
+  --accent: #073cfd;
+  --light-blue: #eef1ff;
+  --light-bg: #f5f7ff;
+  --text-gray: #59647a;
+  --text-light: #687287;
+  --footer-text: #cbd2df;
+  --border: #e5e9f2;
 }
+
 * {
   box-sizing: border-box;
 }
@@ -12,7 +24,7 @@ body {
   min-width: 1240px;
   font-family: Arial, Helvetica, sans-serif;
   color: var(--dark);
-  background-color: #ffffff;
+  background-color: var(--white);
 }
 a {
   color: inherit;
@@ -26,8 +38,8 @@ img {
   margin: 0 auto;
 }
 .header {
-  border-bottom: 1px solid #e5e9f2;
-  background-color: #ffffff;
+  border-bottom: 1px solid var(--border);
+  background-color: var(--white);
 }
 .header__inner {
   height: 84px;
@@ -39,10 +51,10 @@ img {
 .logo {
   font-size: 28px;
   font-weight: 800;
-  color: #172033;
+  color: var(--dark);
 }
 .logo span {
-  color: #4f6df5;
+  color: var(--primary);
 }
 .nav {
   display: flex;
@@ -54,49 +66,49 @@ img {
   transition: 300ms;
 }
 .nav a:hover {
-  color: #073cfd;
+  color: var(--accent);
 }
 .button {
   display: inline-block;
   padding: 16px 26px;
   border-radius: 10px;
-  background-color: #4f6df5;
-  color: #ffffff;
+  background-color: var(--primary);
+  color: var(--white);
   font-weight: 700;
   text-align: center;
   transition: 300ms;
 }
 .button:hover {
-  background-color: #6882f5;
+  background-color: var(--primary-hover);
 }
 .button:active {
-  background-color: #2d44b6;
+  background-color: var(--primary-active);
 }
 .button--small {
   padding: 12px 20px;
 }
 .button--light {
-  background-color: #eef1ff;
-  color: #4057ca;
+  background-color: var(--light-blue);
+  color: var(--primary);
 }
 .button--light:hover {
-  background-color: #dce0f6;
+  background-color: var(--light-bg);
 }
 .button--light:active {
-  background-color: #c2c9e8;
+  background-color: var(--light-bg);
 }
 .button--white {
-  background-color: #ffffff;
-  color: #3349bd;
+  background-color: var(--white);
+  color: var(--primary);
 }
 .button--white:hover {
-  background-color: #f5f7ff;
+  background-color: var(--light-bg);
 }
 .button--white:active {
-  background-color: #d9dff8;
+    background-color: var(--light-bg);
 }
 .hero {
-  background-color: #f5f7ff;
+      background-color: var(--light-bg);
   padding: 76px 0;
 }
 .hero__inner {
@@ -110,7 +122,7 @@ img {
 }
 .eyebrow {
   margin: 0 0 14px;
-  color: #4f6df5;
+  color: var(--primary);
   font-size: 15px;
   font-weight: 800;
   text-transform: uppercase;
@@ -139,7 +151,7 @@ h1 {
   margin: 24px 0 30px;
   font-size: 20px;
   line-height: 1.6;
-  color: #59647a;
+  color: var(--text-light);
 }
 .hero__actions {
   display: flex;
@@ -166,9 +178,9 @@ h1 {
 .card {
   width: 377px;
   padding: 30px;
-  border: 1px solid #dfe4ef;
+  border: 1px solid var(--border);
   border-radius: 16px;
-  background-color: #ffffff;
+  background-color: var(--white);
 }
 .card img {
   width: 58px;
@@ -181,12 +193,12 @@ h1 {
 }
 .card p {
   margin: 0;
-  color: #687287;
+  color: var(--text-light);
   line-height: 1.55;
 }
 .program {
   padding: 78px 0;
-  background-color: #f8f9fc;
+  background-color: var(--light-bg);
 }
 .program__inner {
   display: flex;
@@ -197,7 +209,7 @@ h1 {
   width: 520px;
   padding: 34px;
   border-radius: 20px;
-  background-color: #e9edff;
+  background-color: var(--light-bg);
 }
 .program__image {
   width: 452px;
@@ -221,12 +233,12 @@ h1 {
   align-items: center;
   gap: 16px;
   padding: 17px 18px;
-  border: 1px solid #dde2ef;
+  border: 1px solid var(--border);
   border-radius: 12px;
-  background-color: #ffffff;
+  background-color: var(--white);
 }
 .program__item strong {
-  color: #4f6df5;
+  color: var(--primary);
   font-size: 18px;
 }
 .signup {
@@ -239,11 +251,11 @@ h1 {
   gap: 60px;
   padding: 42px 48px;
   border-radius: 20px;
-  background-color: #4f6df5;
-  color: #ffffff;
+  background-color: var(--primary);
+  color: var(--white);
 }
 .signup__box .eyebrow {
-  color: #dfe5ff;
+  color: var(--light-blue);
 }
 .signup__box h2 {
   margin: 0 0 10px;
@@ -251,12 +263,12 @@ h1 {
 }
 .signup__box p {
   margin: 0;
-  color: #e9edff;
+  color: var(--light-blue);
 }
 .footer {
   padding: 46px 0;
-  background-color: #172033;
-  color: #cbd2df;
+  background-color: var(--dark-bg);
+  color: var(--text-light);
 }
 .footer__inner {
   display: flex;
@@ -264,7 +276,7 @@ h1 {
   gap: 80px;
 }
 .logo--footer {
-  color: #ffffff;
+  color: var(--white);
 }
 .footer p {
   width: 320px;
@@ -273,10 +285,17 @@ h1 {
 .footer__contacts {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 10px; 
+  transition: 300ms; 
+}
+.footer__contacts:hover {
+  color: var(--primary);
+}
+.footer__contacts:active {
+  color: var(--primary-active);
 }
 .footer__contacts strong {
-  color: #ffffff;
+  color: var(--white);
   margin-bottom: 4px;
 }
 /* Урок 6: адаптивные стили намеренно отсутствуют. */
